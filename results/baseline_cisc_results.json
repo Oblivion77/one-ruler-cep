@@ -1,0 +1,18 @@
+{
+  "STATUS": "FIDELITY FAILED \u2014 NOT CISC's real accuracy. Do not cite as a CISC result.",
+  "reason": "CISC is a discrete method; quick reimplementation + continuous-data discretization scores below chance (0-17.5% eq-freq, ~35% eq-width), reflecting the crude adaptation not CISC. Faithful comparison needs authors' implementation.",
+  "eq_freq_by_K_pct": {
+    "2": 0.0,
+    "3": 6.76,
+    "5": 13.01,
+    "8": 4.96,
+    "12": 17.52
+  },
+  "eq_width_by_K_pct": {
+    "5": 36.0,
+    "8": 37.7,
+    "12": 34.7,
+    "16": 35.5
+  },
+  "use_instead": "RESULTS_BASELINES.md (published T\u00fcbingen numbers)"
+}

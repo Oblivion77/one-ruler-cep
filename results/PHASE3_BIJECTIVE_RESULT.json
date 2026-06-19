@@ -1,0 +1,189 @@
+{
+  "test": "bijective_falsification",
+  "pre_registered_prediction": "bijective pairs \u2192 ~50% accuracy at noise=0",
+  "bij_mean_noise0": 0.2758333333333333,
+  "bij_range_noise0": [
+    0.0,
+    0.78
+  ],
+  "nonbij_mean_noise0": 1.0,
+  "gate_pass": false,
+  "detail": {
+    "0.0": {
+      "cubic": {
+        "correct_xy": 0.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "exp": {
+        "correct_xy": 0.405,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "linear": {
+        "correct_xy": 0.0,
+        "ties": 1.0,
+        "n_pairs": 200
+      },
+      "tanh": {
+        "correct_xy": 0.78,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "sinh": {
+        "correct_xy": 0.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "odd_sqrt": {
+        "correct_xy": 0.47,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "NONBIJ_quadratic": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_abs": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_sin": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      }
+    },
+    "0.01": {
+      "cubic": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "exp": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "linear": {
+        "correct_xy": 0.44,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "tanh": {
+        "correct_xy": 0.96,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "sinh": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "odd_sqrt": {
+        "correct_xy": 0.84,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "NONBIJ_quadratic": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_abs": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_sin": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      }
+    },
+    "0.05": {
+      "cubic": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "exp": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "linear": {
+        "correct_xy": 0.47,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "tanh": {
+        "correct_xy": 0.945,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "sinh": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "odd_sqrt": {
+        "correct_xy": 0.945,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "NONBIJ_quadratic": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_abs": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_sin": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      }
+    },
+    "0.2": {
+      "cubic": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "exp": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "linear": {
+        "correct_xy": 0.54,
+        "ties": 0.005,
+        "n_pairs": 200
+      },
+      "tanh": {
+        "correct_xy": 0.47,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "sinh": {
+        "correct_xy": 1.0,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "odd_sqrt": {
+        "correct_xy": 0.87,
+        "ties": 0.0,
+        "n_pairs": 200
+      },
+      "NONBIJ_quadratic": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_abs": {
+        "correct_xy": 1.0,
+        "ties": 0.0
+      },
+      "NONBIJ_sin": {
+        "correct_xy": 0.97,
+        "ties": 0.0
+      }
+    }
+  }
+}

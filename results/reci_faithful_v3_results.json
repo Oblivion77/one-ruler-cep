@@ -1,0 +1,30 @@
+{
+  "mono2": {
+    "weighted": 69.94,
+    "unweighted": 61.76
+  },
+  "mono3": {
+    "weighted": 69.51,
+    "unweighted": 61.76
+  },
+  "mono4": {
+    "weighted": 71.42,
+    "unweighted": 65.69
+  },
+  "poly1": {
+    "weighted": 69.81,
+    "unweighted": 61.76
+  },
+  "poly2": {
+    "weighted": 73.06,
+    "unweighted": 65.69
+  },
+  "poly3": {
+    "weighted": 66.82,
+    "unweighted": 59.8
+  },
+  "logistic": {
+    "weighted": 64.18,
+    "unweighted": 58.82
+  }
+}

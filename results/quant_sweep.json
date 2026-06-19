@@ -1,0 +1,32 @@
+{
+  "sweep": [
+    {
+      "levels": 64,
+      "N": 102,
+      "ties": 0,
+      "apriori_pct": 68.006
+    },
+    {
+      "levels": 128,
+      "N": 102,
+      "ties": 0,
+      "apriori_pct": 66.231
+    },
+    {
+      "levels": 256,
+      "N": 102,
+      "ties": 0,
+      "apriori_pct": 74.663
+    },
+    {
+      "levels": 512,
+      "N": 102,
+      "ties": 0,
+      "apriori_pct": 69.193
+    }
+  ],
+  "best_levels": 256,
+  "best_apriori_pct": 74.663,
+  "default_256_rank": 1,
+  "note": "Pre-registered in PAPER.md Limitation 7. 256 was locked a-priori."
+}

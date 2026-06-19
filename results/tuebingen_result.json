@@ -1,0 +1,648 @@
+{
+  "weighted_acc": 0.13095779250296768,
+  "unweighted_acc": 0.21568627450980393,
+  "n": 102,
+  "skipped": 6,
+  "pval": 0.9999999991450674,
+  "curve": [
+    [
+      0.2,
+      20,
+      0.11125923526406936
+    ],
+    [
+      0.4,
+      40,
+      0.2921904287530639
+    ],
+    [
+      0.6,
+      61,
+      0.2327125020194327
+    ],
+    [
+      0.8,
+      81,
+      0.18967288049509978
+    ],
+    [
+      1.0,
+      102,
+      0.13095779250296768
+    ]
+  ],
+  "results": [
+    {
+      "pid": "0001",
+      "w": 0.166,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0002",
+      "w": 0.166,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0003",
+      "w": 0.167,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0004",
+      "w": 0.166,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0005",
+      "w": 0.143,
+      "correct": true,
+      "margin": 0.010163749294184076
+    },
+    {
+      "pid": "0006",
+      "w": 0.143,
+      "correct": true,
+      "margin": 0.0026329647182727752
+    },
+    {
+      "pid": "0007",
+      "w": 0.143,
+      "correct": true,
+      "margin": 0.004266666666666667
+    },
+    {
+      "pid": "0008",
+      "w": 0.143,
+      "correct": true,
+      "margin": 0.0026041666666666665
+    },
+    {
+      "pid": "0009",
+      "w": 0.143,
+      "correct": true,
+      "margin": 0.002653927813163482
+    },
+    {
+      "pid": "0010",
+      "w": 0.143,
+      "correct": true,
+      "margin": 0.0026371308016877636
+    },
+    {
+      "pid": "0011",
+      "w": 0.142,
+      "correct": true,
+      "margin": 0.002627430373095113
+    },
+    {
+      "pid": "0012",
+      "w": 0.5,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0013",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0014",
+      "w": 0.25,
+      "correct": true,
+      "margin": 0.004807692307692308
+    },
+    {
+      "pid": "0015",
+      "w": 0.25,
+      "correct": true,
+      "margin": 0.004830917874396135
+    },
+    {
+      "pid": "0016",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0017",
+      "w": 0.5,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0018",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.03184713375796178
+    },
+    {
+      "pid": "0019",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0020",
+      "w": 0.166,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0021",
+      "w": 0.167,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0022",
+      "w": 0.333,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0023",
+      "w": 0.333,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0024",
+      "w": 0.334,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0025",
+      "w": 0.125,
+      "correct": true,
+      "margin": 0.004140786749482402
+    },
+    {
+      "pid": "0026",
+      "w": 0.125,
+      "correct": true,
+      "margin": 0.010822510822510822
+    },
+    {
+      "pid": "0027",
+      "w": 0.125,
+      "correct": true,
+      "margin": 0.0022271714922048997
+    },
+    {
+      "pid": "0028",
+      "w": 0.125,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0029",
+      "w": 0.125,
+      "correct": true,
+      "margin": 0.0043859649122807015
+    },
+    {
+      "pid": "0030",
+      "w": 0.125,
+      "correct": true,
+      "margin": 0.0020920502092050207
+    },
+    {
+      "pid": "0031",
+      "w": 0.125,
+      "correct": true,
+      "margin": 0.006224066390041493
+    },
+    {
+      "pid": "0032",
+      "w": 0.125,
+      "correct": true,
+      "margin": 0.0022271714922048997
+    },
+    {
+      "pid": "0033",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.005405405405405406
+    },
+    {
+      "pid": "0034",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.010810810810810811
+    },
+    {
+      "pid": "0035",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0036",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.005376344086021506
+    },
+    {
+      "pid": "0037",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.010869565217391304
+    },
+    {
+      "pid": "0038",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0039",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0040",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0041",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0042",
+      "w": 0.5,
+      "correct": false,
+      "margin": 0.0005694760820045558
+    },
+    {
+      "pid": "0043",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0044",
+      "w": 0.25,
+      "correct": true,
+      "margin": 0.0008316008316008316
+    },
+    {
+      "pid": "0045",
+      "w": 0.25,
+      "correct": true,
+      "margin": 0.0008900756564307966
+    },
+    {
+      "pid": "0046",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0047",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0048",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0049",
+      "w": 0.333,
+      "correct": false,
+      "margin": 0.010752688172043012
+    },
+    {
+      "pid": "0050",
+      "w": 0.333,
+      "correct": false,
+      "margin": 0.005291005291005291
+    },
+    {
+      "pid": "0051",
+      "w": 0.334,
+      "correct": false,
+      "margin": 0.005235602094240838
+    },
+    {
+      "pid": "0056",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0057",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0058",
+      "w": 0.084,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0059",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0060",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0061",
+      "w": 0.084,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0062",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0063",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0064",
+      "w": 0.084,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0065",
+      "w": 0.333,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0066",
+      "w": 0.333,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0067",
+      "w": 0.334,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0068",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.003952569169960474
+    },
+    {
+      "pid": "0069",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.007523939808481532
+    },
+    {
+      "pid": "0070",
+      "w": 1.0,
+      "correct": true,
+      "margin": 0.0035587188612099642
+    },
+    {
+      "pid": "0072",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.009370816599732263
+    },
+    {
+      "pid": "0073",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0074",
+      "w": 0.083,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0075",
+      "w": 0.084,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0076",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0077",
+      "w": 0.5,
+      "correct": true,
+      "margin": 0.0032620514679231605
+    },
+    {
+      "pid": "0078",
+      "w": 0.3333,
+      "correct": true,
+      "margin": 0.003745318352059925
+    },
+    {
+      "pid": "0079",
+      "w": 0.3333,
+      "correct": false,
+      "margin": 0.002793296089385475
+    },
+    {
+      "pid": "0080",
+      "w": 0.3334,
+      "correct": false,
+      "margin": 0.005797101449275362
+    },
+    {
+      "pid": "0081",
+      "w": 0.3333,
+      "correct": false,
+      "margin": 0.0051813471502590676
+    },
+    {
+      "pid": "0082",
+      "w": 0.3333,
+      "correct": false,
+      "margin": 0.005263157894736842
+    },
+    {
+      "pid": "0083",
+      "w": 0.3334,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0084",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0085",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0086",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0087",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.002421307506053269
+    },
+    {
+      "pid": "0088",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0089",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0090",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0091",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0092",
+      "w": 0.25,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0093",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0091324200913242
+    },
+    {
+      "pid": "0094",
+      "w": 0.3333,
+      "correct": true,
+      "margin": 0.0004868549172346641
+    },
+    {
+      "pid": "0095",
+      "w": 0.3333,
+      "correct": false,
+      "margin": 0.005265467310223783
+    },
+    {
+      "pid": "0096",
+      "w": 0.3333,
+      "correct": false,
+      "margin": 0.004424778761061947
+    },
+    {
+      "pid": "0097",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0098",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0099",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0008635578583765112
+    },
+    {
+      "pid": "0100",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0101",
+      "w": 0.5,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0102",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0103",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0104",
+      "w": 0.2,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0106",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0107",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    },
+    {
+      "pid": "0108",
+      "w": 1.0,
+      "correct": false,
+      "margin": 0.0
+    }
+  ]
+}

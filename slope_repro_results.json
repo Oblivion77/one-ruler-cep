@@ -1,0 +1,12 @@
+{
+  "global-only": {
+    "weighted": 68.73,
+    "unweighted": 60.78,
+    "undecided": 0
+  },
+  "global+local": {
+    "weighted": 73.9,
+    "unweighted": 66.67,
+    "undecided": 0
+  }
+}

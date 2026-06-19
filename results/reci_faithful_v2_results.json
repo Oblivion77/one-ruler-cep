@@ -1,0 +1,50 @@
+{
+  "cdt3": {
+    "weighted": 70.46,
+    "unweighted": 62.75
+  },
+  "poly2": {
+    "weighted": 63.32,
+    "unweighted": 57.84
+  },
+  "poly3": {
+    "weighted": 63.75,
+    "unweighted": 58.82
+  },
+  "poly4": {
+    "weighted": 63.75,
+    "unweighted": 58.82
+  },
+  "poly5": {
+    "weighted": 63.75,
+    "unweighted": 58.82
+  },
+  "poly6": {
+    "weighted": 63.75,
+    "unweighted": 58.82
+  },
+  "poly9": {
+    "weighted": 65.7,
+    "unweighted": 58.82
+  },
+  "mono2": {
+    "weighted": 70.89,
+    "unweighted": 63.73
+  },
+  "mono3": {
+    "weighted": 70.46,
+    "unweighted": 62.75
+  },
+  "mono4": {
+    "weighted": 70.46,
+    "unweighted": 62.75
+  },
+  "mono5": {
+    "weighted": 70.46,
+    "unweighted": 62.75
+  },
+  "logistic": {
+    "weighted": 65.05,
+    "unweighted": 58.82
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "N": 102,
+  "apriori_pct": 74.663,
+  "bootstrap_n": 1000,
+  "seed": 42,
+  "ci_95_lo_pct": 63.16,
+  "ci_95_hi_pct": 84.65,
+  "ci_90_lo_pct": 64.66,
+  "ci_90_hi_pct": 83.31,
+  "boot_mean_pct": 74.8,
+  "boot_std_pp": 5.604,
+  "lower_above_chance": true,
+  "prediction_registered": "95% CI ~66-83%, lower bound >50%",
+  "prediction_holds": false
+}

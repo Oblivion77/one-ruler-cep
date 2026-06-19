@@ -1,0 +1,266 @@
+{
+  "SIM": {
+    "bz2": {
+      "suite": "SIM",
+      "coder": "bz2",
+      "N": 100,
+      "correct": 58,
+      "wrong": 42,
+      "ties": 0,
+      "apriori": 0.58,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 0.76
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.66
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.6133333333333333
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.58
+        }
+      ]
+    },
+    "lzma": {
+      "suite": "SIM",
+      "coder": "lzma",
+      "N": 100,
+      "correct": 42,
+      "wrong": 55,
+      "ties": 3,
+      "apriori": 0.42,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 0.56
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.42
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.44
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.42
+        }
+      ]
+    }
+  },
+  "SIM-c": {
+    "bz2": {
+      "suite": "SIM-c",
+      "coder": "bz2",
+      "N": 100,
+      "correct": 62,
+      "wrong": 38,
+      "ties": 0,
+      "apriori": 0.62,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 0.92
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.76
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.68
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.62
+        }
+      ]
+    },
+    "lzma": {
+      "suite": "SIM-c",
+      "coder": "lzma",
+      "N": 100,
+      "correct": 55,
+      "wrong": 42,
+      "ties": 3,
+      "apriori": 0.55,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 0.72
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.58
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.56
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.55
+        }
+      ]
+    }
+  },
+  "SIM-ln": {
+    "bz2": {
+      "suite": "SIM-ln",
+      "coder": "bz2",
+      "N": 100,
+      "correct": 68,
+      "wrong": 32,
+      "ties": 0,
+      "apriori": 0.68,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 1.0
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.82
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.72
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.68
+        }
+      ]
+    },
+    "lzma": {
+      "suite": "SIM-ln",
+      "coder": "lzma",
+      "N": 100,
+      "correct": 60,
+      "wrong": 36,
+      "ties": 4,
+      "apriori": 0.6,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 0.76
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.72
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.6533333333333333
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.6
+        }
+      ]
+    }
+  },
+  "SIM-G": {
+    "bz2": {
+      "suite": "SIM-G",
+      "coder": "bz2",
+      "N": 100,
+      "correct": 68,
+      "wrong": 32,
+      "ties": 0,
+      "apriori": 0.68,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 0.92
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.86
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.72
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.68
+        }
+      ]
+    },
+    "lzma": {
+      "suite": "SIM-G",
+      "coder": "lzma",
+      "N": 100,
+      "correct": 48,
+      "wrong": 51,
+      "ties": 1,
+      "apriori": 0.48,
+      "skipped": 0,
+      "curve": [
+        {
+          "frac": 0.25,
+          "k": 25,
+          "acc": 0.68
+        },
+        {
+          "frac": 0.5,
+          "k": 50,
+          "acc": 0.6
+        },
+        {
+          "frac": 0.75,
+          "k": 75,
+          "acc": 0.49333333333333335
+        },
+        {
+          "frac": 1.0,
+          "k": 100,
+          "acc": 0.48
+        }
+      ]
+    }
+  }
+}

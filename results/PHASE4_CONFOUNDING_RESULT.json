@@ -1,0 +1,22 @@
+{
+  "test": "confounding_detector",
+  "pre_registered_seed": 99,
+  "N_direct": 500,
+  "N_confounded": 500,
+  "direct_median_abs_s": 0.0821,
+  "confounded_median_abs_s": 0.0133,
+  "direct_mean_abs_s": 0.1159,
+  "confounded_mean_abs_s": 0.0188,
+  "mw_p": 2.7922e-68,
+  "top25_purity_direct": 0.96,
+  "bottom25_recall_confounded": 0.74,
+  "confounded_direction_accuracy": 0.506,
+  "direct_direction_accuracy": 0.886,
+  "sep_pass": true,
+  "mw_pass": true,
+  "top25_pass": true,
+  "bottom25_pass": true,
+  "dir_acc_pass": true,
+  "gate_pass": true,
+  "note": "All 5 pre-registered conditions passed. JSON manually reconstructed from stdout due to numpy bool serialization bug in original script."
+}

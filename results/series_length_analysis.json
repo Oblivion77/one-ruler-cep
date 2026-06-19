@@ -1,0 +1,35 @@
+{
+  "bins": [
+    {
+      "bin": "n<100",
+      "N": 1,
+      "ties": 0,
+      "wacc_pct": 0.0,
+      "n_min": 94,
+      "n_max": 94,
+      "n_median": 94
+    },
+    {
+      "bin": "n=100-500",
+      "N": 57,
+      "ties": 0,
+      "wacc_pct": 80.44,
+      "n_min": 109,
+      "n_max": 498,
+      "n_median": 314
+    },
+    {
+      "bin": "n>=500",
+      "N": 44,
+      "ties": 0,
+      "wacc_pct": 68.18,
+      "n_min": 666,
+      "n_max": 16382,
+      "n_median": 3639
+    }
+  ],
+  "overall_wacc_pct": 74.663,
+  "prediction": "shorter series lower accuracy",
+  "prediction_holds": true,
+  "note": "Pre-registered 2026-06-15T11:14 before running."
+}

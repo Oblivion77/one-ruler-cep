@@ -1,0 +1,133 @@
+{
+  "prereg": "PREREG_TESTS_V3.md",
+  "n_pairs_total": 102,
+  "test1_subsample": {
+    "curve": [
+      {
+        "n_sub": 30,
+        "n_pairs": 74,
+        "reps": 25,
+        "wacc_pct": 50.26,
+        "tie_rate_pct": 1.51
+      },
+      {
+        "n_sub": 50,
+        "n_pairs": 74,
+        "reps": 25,
+        "wacc_pct": 57.56,
+        "tie_rate_pct": 1.41
+      },
+      {
+        "n_sub": 75,
+        "n_pairs": 74,
+        "reps": 25,
+        "wacc_pct": 55.5,
+        "tie_rate_pct": 1.03
+      },
+      {
+        "n_sub": 100,
+        "n_pairs": 74,
+        "reps": 25,
+        "wacc_pct": 55.36,
+        "tie_rate_pct": 0.66
+      },
+      {
+        "n_sub": 150,
+        "n_pairs": 74,
+        "reps": 25,
+        "wacc_pct": 55.46,
+        "tie_rate_pct": 1.01
+      },
+      {
+        "n_sub": 250,
+        "n_pairs": 74,
+        "reps": 25,
+        "wacc_pct": 60.72,
+        "tie_rate_pct": 0.36
+      }
+    ],
+    "prediction": "monotone increasing; n=30->55-63%",
+    "monotone_within_1pp": false
+  },
+  "test2_noise": {
+    "curve": [
+      {
+        "k": 0.0,
+        "wacc_pct": 74.66
+      },
+      {
+        "k": 0.1,
+        "wacc_pct": 68.94
+      },
+      {
+        "k": 0.25,
+        "wacc_pct": 67.74
+      },
+      {
+        "k": 0.5,
+        "wacc_pct": 63.51
+      },
+      {
+        "k": 1.0,
+        "wacc_pct": 53.57
+      },
+      {
+        "k": 2.0,
+        "wacc_pct": 50.72
+      }
+    ],
+    "prediction": "monotone decline to ~chance at k=2"
+  },
+  "test3_transform": {
+    "identity": {
+      "wacc_pct": 74.66,
+      "tie_rate_pct": 0.0
+    },
+    "rank": {
+      "wacc_pct": 58.72,
+      "tie_rate_pct": 0.98
+    },
+    "gaussianize": {
+      "wacc_pct": 73.48,
+      "tie_rate_pct": 0.98
+    },
+    "copula_preserved_within_5pp": false,
+    "prediction": "rank/gaussian stay >=68% if copula-driven; collapse => marginal-driven (IGCI-like)"
+  },
+  "test4_reliability": {
+    "bins": [
+      {
+        "bin": 1,
+        "N": 21,
+        "mean_abs_s": 0.0071,
+        "wacc_pct": 65.26
+      },
+      {
+        "bin": 2,
+        "N": 20,
+        "mean_abs_s": 0.0252,
+        "wacc_pct": 27.71
+      },
+      {
+        "bin": 3,
+        "N": 20,
+        "mean_abs_s": 0.0537,
+        "wacc_pct": 82.24
+      },
+      {
+        "bin": 4,
+        "N": 20,
+        "mean_abs_s": 0.1904,
+        "wacc_pct": 86.85
+      },
+      {
+        "bin": 5,
+        "N": 21,
+        "mean_abs_s": 5.3375,
+        "wacc_pct": 87.03
+      }
+    ],
+    "monotone_within_2pp": false,
+    "prediction": "monotone increasing; bottom ~50-60%, top ~90%"
+  }
+}

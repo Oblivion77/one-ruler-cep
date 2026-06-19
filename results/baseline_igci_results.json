@@ -1,0 +1,27 @@
+{
+  "N": 102,
+  "weighted": true,
+  "compression_apriori_pct": 74.66,
+  "igci_gaussian_apriori_pct": 54.51,
+  "igci_uniform_apriori_pct": 66.06,
+  "vs_gaussian": {
+    "ref": "gaussian",
+    "agree_rate_pct": 59.03,
+    "n_disagree": 40,
+    "acc_when_agree_pct": 74.71,
+    "comp_wins_disagreements_pct": 74.6,
+    "signed_rank_corr": 0.262,
+    "oracle_combiner_pct": 72.12
+  },
+  "vs_uniform": {
+    "ref": "uniform",
+    "agree_rate_pct": 65.82,
+    "n_disagree": 33,
+    "acc_when_agree_pct": 80.94,
+    "comp_wins_disagreements_pct": 62.6,
+    "signed_rank_corr": 0.358,
+    "oracle_combiner_pct": 76.89
+  },
+  "estimator": "slope (integral); entropy-estimator variant NOT run",
+  "prereg": "PREREG_BASELINE_IGCI.md"
+}

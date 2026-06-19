@@ -1,0 +1,122 @@
+{
+  "baseline_pct": 74.66,
+  "variants": {
+    "baseline (bz2)": {
+      "acc_pct": 74.66,
+      "delta_pp": 0.0,
+      "boot_delta_ci_pp": [
+        0.0,
+        0.0
+      ],
+      "splithalf_delta_pp": [
+        0.0,
+        0.0
+      ],
+      "real_gain": false
+    },
+    "E1 multi-compressor": {
+      "acc_pct": 75.53,
+      "delta_pp": 0.86,
+      "boot_delta_ci_pp": [
+        -6.64,
+        8.1
+      ],
+      "splithalf_delta_pp": [
+        7.44,
+        -5.57
+      ],
+      "real_gain": false
+    },
+    "E2 dither+avg": {
+      "acc_pct": 76.26,
+      "delta_pp": 1.6,
+      "boot_delta_ci_pp": [
+        -8.03,
+        11.08
+      ],
+      "splithalf_delta_pp": [
+        5.69,
+        -2.4
+      ],
+      "real_gain": false
+    },
+    "E3a detrend MA-7": {
+      "acc_pct": 75.59,
+      "delta_pp": 0.93,
+      "boot_delta_ci_pp": [
+        -12.46,
+        13.98
+      ],
+      "splithalf_delta_pp": [
+        13.34,
+        -11.19
+      ],
+      "real_gain": false
+    },
+    "E3b detrend binned-16": {
+      "acc_pct": 73.74,
+      "delta_pp": -0.92,
+      "boot_delta_ci_pp": [
+        -10.13,
+        7.93
+      ],
+      "splithalf_delta_pp": [
+        1.76,
+        -3.55
+      ],
+      "real_gain": false
+    },
+    "RECI alone": {
+      "acc_pct": 62.32,
+      "delta_pp": -12.34,
+      "boot_delta_ci_pp": [
+        -25.99,
+        1.7
+      ],
+      "splithalf_delta_pp": [
+        -5.92,
+        -18.61
+      ],
+      "real_gain": false
+    },
+    "IGCI-uniform alone": {
+      "acc_pct": 66.06,
+      "delta_pp": -8.6,
+      "boot_delta_ci_pp": [
+        -23.52,
+        7.12
+      ],
+      "splithalf_delta_pp": [
+        3.87,
+        -20.78
+      ],
+      "real_gain": false
+    },
+    "E4 ens comp+IGCI": {
+      "acc_pct": 75.65,
+      "delta_pp": 0.99,
+      "boot_delta_ci_pp": [
+        -8.92,
+        10.89
+      ],
+      "splithalf_delta_pp": [
+        6.63,
+        -4.52
+      ],
+      "real_gain": false
+    },
+    "E5 ens comp+IGCI+RECI": {
+      "acc_pct": 74.84,
+      "delta_pp": 0.18,
+      "boot_delta_ci_pp": [
+        -9.29,
+        9.92
+      ],
+      "splithalf_delta_pp": [
+        2.81,
+        -2.38
+      ],
+      "real_gain": false
+    }
+  }
+}

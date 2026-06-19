@@ -1,0 +1,17 @@
+{
+  "N": 102,
+  "weighted": true,
+  "tie_convention": "incorrect",
+  "discretization": "equal-frequency",
+  "by_K": {
+    "2": 0.0,
+    "3": 6.76,
+    "5": 13.01,
+    "8": 4.96,
+    "12": 17.52
+  },
+  "range_pct": [
+    0.0,
+    17.52
+  ]
+}
